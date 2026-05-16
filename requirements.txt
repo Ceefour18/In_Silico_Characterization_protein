@@ -1,0 +1,10 @@
+Biopython
+pandas
+numpy
+matplotlib
+jupyter
+seaborn
+requests
+lxml
+tqdm
+ipykernel

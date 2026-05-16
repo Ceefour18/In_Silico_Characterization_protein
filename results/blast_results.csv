@@ -1,0 +1,13 @@
+Title,Length,Score,E-value,Identity %,Coverage %,Organism
+ref|XP_068487117.1| uncharacterized protein [Phaseolus vulga,2523,13603.0,0.0,100.0,100.0,Unknown
+ref|XP_068504414.1| LOW QUALITY PROTEIN: uncharacterized pro,2534,13282.0,0.0,97.6,100.6,Unknown
+ref|XP_068479017.1| uncharacterized protein [Phaseolus vulga,1785,9471.0,0.0,99.4,69.8,Unknown
+gb|KAK7357859.1| hypothetical protein VNO80_17156 [Phaseolus,1989,6333.0,0.0,87.3,53.2,Unknown
+ref|XP_027923797.1| uncharacterized protein LOC114181520 [Vi,1727,5686.0,0.0,71.1,57.7,Unknown
+ref|XP_027911672.1| uncharacterized protein LOC114170393 [Vi,1598,5663.0,0.0,69.2,58.6,Unknown
+ref|XP_027922695.1| LOW QUALITY PROTEIN: uncharacterized pro,1799,5663.0,0.0,71.2,57.7,Unknown
+ref|XP_027927865.1| uncharacterized protein LOC114184753 [Vi,1617,5659.0,0.0,69.1,58.6,Unknown
+ref|XP_027922907.1| uncharacterized protein LOC114180818 [Vi,1496,5637.0,0.0,68.7,58.8,Unknown
+ref|XP_027903774.1| uncharacterized protein LOC114163678 [Vi,1718,5654.0,0.0,70.6,57.7,Unknown
+gb|KAK7357859.1| hypothetical protein VNO80_17156 [Phaseolus,1989,334.0,3.85555e-26,63.8,3.7,Unknown
+ref|XP_027922695.1| LOW QUALITY PROTEIN: uncharacterized pro,1799,285.0,2.26527e-20,39.0,7.0,Unknown

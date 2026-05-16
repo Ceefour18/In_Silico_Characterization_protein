@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+results/blast_results.xml
+Thumbs.db
+desktop.ini
+.vscode/
